@@ -11,3 +11,7 @@ __pycache__/
 *.log
 models.json
 auth.json
+
+*.bak
+*.sqlite3*
+*.jsonl
