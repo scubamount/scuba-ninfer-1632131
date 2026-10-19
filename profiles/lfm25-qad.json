@@ -1,0 +1,35 @@
+{
+  "id": "lfm25-qad-32k",
+  "name": "LFM2.5-24B-A2B QAD Q4_0 · 32K",
+  "engineType": "llama.cpp",
+  "enginePath": "runtime/llama-server.exe",
+  "modelPath": "LFM2.5-24B-A2B-QAD-Q4_0.gguf",
+  "parameters": {
+    "--alias": "lfm2.5-24b-a2b",
+    "--host": "127.0.0.1",
+    "--port": "18082",
+    "--ctx-size": "32768",
+    "--parallel": "1",
+    "--gpu-layers": "all",
+    "--fit": "off",
+    "--flash-attn": "on",
+    "--cache-type-k": "q4_0",
+    "--cache-type-v": "q4_0",
+    "--batch-size": "512",
+    "--ubatch-size": "128",
+    "--jinja": null,
+    "--no-context-shift": null,
+    "--no-webui": null,
+    "--temp": "0.1",
+    "--top-k": "50",
+    "--repeat-penalty": "1.05"
+  },
+  "environment": {},
+  "notes": {
+    "scope": "Conservative working profile; not a maximum-context claim. Normal desktop applications remain open.",
+    "output_reserve": 8192,
+    "runtime": "llama.cpp b11669 / 620d2225cc436ab0b001e3200e590e3b286ef9ab; Windows x64 CUDA 13.4",
+    "checkpoint_revision": "0912d33141f77e10705345a6732bfd83f0252fdc",
+    "checkpoint_sha256": "d1c03f73ecaf61017d70419eec9e5dc0b05d50ae26c23d522829b934fbabf8a5"
+  }
+}

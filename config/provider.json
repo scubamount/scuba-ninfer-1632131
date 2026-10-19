@@ -1,0 +1,14 @@
+{
+  "deployment_root": "deployments/swift-xxs-ninfer",
+  "profile": "profiles/swift-xxs-128k.json",
+  "additional_models": [],
+  "host": "127.0.0.1",
+  "port": 18081,
+  "backend_port": 18082,
+  "idle_seconds": 300,
+  "startup_timeout_seconds": 300,
+  "queue_timeout_seconds": 1200,
+  "backend_timeout_seconds": 900,
+  "max_pending": 8,
+  "max_request_bytes": 8388608
+}

@@ -1,0 +1,41 @@
+{
+  "id": "lfm25-ud3-64k",
+  "name": "LFM2.5 UD-Q3_K_XL · 64K tested fallback",
+  "engineType": "llama.cpp",
+  "enginePath": "runtime/llama-server.exe",
+  "modelPath": "LFM2.5-24B-A2B-UD-Q3_K_XL.gguf",
+  "parameters": {
+    "--alias": "lfm2.5-24b-a2b-64k",
+    "--host": "127.0.0.1",
+    "--port": "18082",
+    "--ctx-size": "65536",
+    "--parallel": "1",
+    "--gpu-layers": "all",
+    "--fit": "off",
+    "--flash-attn": "on",
+    "--cache-type-k": "f16",
+    "--cache-type-v": "f16",
+    "--batch-size": "512",
+    "--ubatch-size": "128",
+    "--jinja": null,
+    "--no-context-shift": null,
+    "--no-webui": null,
+    "--temp": "0.1",
+    "--top-k": "50",
+    "--repeat-penalty": "1.05"
+  },
+  "environment": {},
+  "notes": {
+    "scope": "Manual shared-engine catalog; keep desktop applications open.",
+    "output_reserve": 8192,
+    "runtime": "llama.cpp b11669 / 620d2225cc436ab0b001e3200e590e3b286ef9ab; Windows x64 CUDA 13.4",
+    "checkpoint_repository": "unsloth/LFM2.5-24B-A2B-GGUF",
+    "checkpoint_revision": "faa77113e93335b63423e9e8d33395f86eaf8946",
+    "checkpoint_sha256": "d54834c785c7e265f1cb7375e47aa6f55a0b7cfab75816254c4d2e0c82fd5efc",
+    "qualification": "One57323-token uncached input passed retrieval3/3, SSE, short completion and dependent fixture tool. Not a coding benchmark or maximum.",
+    "quality_warning": "",
+    "physical_ram_limit_gib": 16,
+    "minimum_free_vram_mib": 512
+  },
+  "omoProvider": "local-llama-64k"
+}

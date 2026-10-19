@@ -1,0 +1,13 @@
+state/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.ninfer
+*.gguf
+*.safetensors
+*.exe
+*.dll
+*.log
+models.json
+auth.json
