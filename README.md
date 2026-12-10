@@ -211,3 +211,7 @@ Assets remain outside Git under the `deployment_root` configured for each catalo
 - Original converted Swift model SHA-256: `daecbc9d7f97e51395198a14a412ae5d5b1719ee2057e7f2aaeb43030e5c4615`. The verified 2026-10-17 reconstruction is `5c4361c92b7a5b6acb7a68b4e0ada434ee09e2d7d85b505a2da7196f0ad0c0cf`; generated UUIDs prevent assuming reproducible whole-file identity. Use the reconstruction's pinned-input/payload verification receipt as well as its new hash.
 
 Lifecycle logs contain metadata and output byte counts, never raw prompts, responses, headers or environments. Weights, binaries, credentials, private registries, user sessions and runtime state stay outside publication.
+
+## License
+
+The original controller code, configuration, tests, and documentation in this repository are licensed under the [Apache License, Version 2.0](LICENSE). The external inference engines, model weights, and other third-party assets are not covered by this license and retain their own terms.
